@@ -1,0 +1,6 @@
+{
+    "rewrites": [
+        { "source": "/(.*)", "destination": "/its_quiz.html"}
+    ]
+
+}
